@@ -1,3 +1,10 @@
+## [2.0.6](https://github.com/Thingstead/Thingstead.Aspire.Hosting.Ngrok/compare/v2.0.5...v2.0.6) (2026-12-07)
+
+
+### Bug Fixes
+
+* point package metadata and consumer feed to Thingstead ([c99c91e](https://github.com/Thingstead/Thingstead.Aspire.Hosting.Ngrok/commit/c99c91e65614a965297df2be870340c1a8b6538d))
+
 ## [2.0.5](https://github.com/jwill824/Thingstead.Aspire.Hosting.Ngrok/compare/v2.0.4...v2.0.5) (2025-12-18)
 
 
